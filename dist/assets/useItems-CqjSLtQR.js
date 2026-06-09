@@ -1,0 +1,1 @@
+import{m as s,s as l,f as o}from"./index-C3d9e7oX.js";const t=o(l.get());function u(){const a=e=>{t.value.push({...e,id:Date.now().toString(),isDone:!1,deletedAt:null}),l.set(t.value)};return{items:s(()=>t.value.filter(e=>!e.deletedAt)),totalAvailable:s(()=>t.value.filter(e=>!e.deletedAt&&!e.isDone).length),addItem:a}}export{u};
